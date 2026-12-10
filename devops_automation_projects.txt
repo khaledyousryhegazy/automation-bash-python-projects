@@ -1,0 +1,67 @@
+DevOps Automation Practice Projects
+===================================
+
+1. Server Health Checker (Bash)
+--------------------------------
+Create a Bash script that checks the health of a Linux server.
+It should report CPU load, memory usage, disk usage, and uptime.
+Show clear warnings when a resource passes a defined threshold.
+Print a readable summary and return a useful exit code.
+The goal is to practice Linux commands, conditions, functions, and script output.
+
+2. Automated Backup & Restore (Python)
+--------------------------------------
+Build a Python script that backs up selected files or directories.
+Allow the user to choose the source and backup destination.
+Add timestamps to backup names and keep useful logs of each run.
+Handle missing paths, permission errors, and other common failures.
+Also implement a restore option and verify that restored files are usable.
+
+3. API Fetcher + JSON Parser (Python)
+-------------------------------------
+Write a script that calls a public or test REST API.
+Check the HTTP response and handle timeouts or failed requests.
+Parse the returned JSON and extract a few useful fields.
+Save the results to a JSON or CSV file.
+Make the API URL and output path configurable through command-line arguments.
+
+4. Log Analyzer (Bash)
+----------------------
+Create a script that reads Linux application or system log files.
+Count errors, warnings, and other important events.
+Allow filtering by date, keyword, or log level.
+Display the most frequent errors and a short summary.
+Practice grep, awk, sort, uniq, pipes, and command-line arguments.
+
+5. Disk Cleanup Automation (Bash)
+---------------------------------
+Build a script that finds old or unnecessary files in a chosen directory.
+Let the user configure the age threshold and file patterns.
+Start with a dry-run mode that lists what would be deleted.
+Require an explicit confirmation before deleting anything.
+Log deleted files and handle permission or path errors safely.
+
+6. AWS Resource Reporter (Python + Boto3)
+-----------------------------------------
+Create a Python script that connects to AWS using Boto3 and existing AWS credentials.
+Collect information about selected resources, such as EC2 instances and EBS volumes.
+Display resource names, IDs, regions, and current states.
+Export the report to JSON or CSV.
+Use read-only permissions, handle AWS API errors, and never hardcode credentials.
+
+Suggested implementation order
+-------------------------------
+1. Server Health Checker
+2. Log Analyzer
+3. Disk Cleanup Automation
+4. API Fetcher + JSON Parser
+5. Automated Backup & Restore
+6. AWS Resource Reporter
+
+General practice rules
+----------------------
+- Build each project yourself without copying a complete solution.
+- Start with a small working version, then add features gradually.
+- Validate inputs and handle errors instead of assuming everything will work.
+- Add a README with setup instructions and example usage.
+- Test normal cases and failure cases.
